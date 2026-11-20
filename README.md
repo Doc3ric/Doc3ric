@@ -1,20 +1,20 @@
 # 👋 Hi, I'm Eric Alenton
 
-### Full-Stack Web & Mobile Developer
+### Full-Stack Software Developer | AI & Business Systems Developer
 
-Building **production-ready web applications**, **AI-powered software**, **cross-platform mobile apps**, and **modern business systems** using Laravel, React, Next.js, React Native, Python, and cloud technologies.
+I build practical software solutions that solve real-world problems — from enterprise business systems and workflow automation to AI-powered applications and mobile solutions.
 
-💼 **Open to Remote • Freelance • Full-Time Opportunities**
+I'm a **BSIT graduate from Bukidnon State University (2026)** with hands-on experience developing, maintaining, and improving production-oriented applications using Laravel, React, Next.js, Python, and modern development technologies.
 
----
+Currently, I work at **Gama Foods Corporation as an IT Specialist**, where I contribute to business system development, IT solutions, data management, system improvements, and process automation.
 
-# 🚀 About Me
+My development experience includes building business management systems, developing a Human Resource Management System for government HR operations, creating AI-powered applications, and developing web and mobile solutions.
 
-I'm a BSIT graduate from the Philippines currently working at the **Provincial Human Resource Management Office (PHRMO)** in Bukidnon, where I maintain and continuously develop a production Human Resource Management System used for government HR operations.
+I enjoy turning complex business requirements into reliable, user-friendly systems that improve productivity, streamline operations, and reduce manual work.
 
-I enjoy solving real-world problems through software—building scalable applications that automate workflows, improve efficiency, and provide great user experiences.
+**My focus is on building software that doesn't just work — it makes work better.**
 
-My experience spans government systems, educational platforms, AI-powered applications, browser extensions, REST APIs, and mobile development.
+💼 **Open to Remote Opportunities • Freelance Projects • Software Development Roles**
 
 ---
 
